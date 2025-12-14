@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+  <link rel="icon" href="png.png" type="image/png">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: #0f0f0f;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 40px;
+      color: #00e676;
+      letter-spacing: 1px;
+    }
+
+    .icons {
+      display: flex;
+      gap: 40px;
+    }
+
+    .icon {
+      width: 120px;
+      height: 120px;
+      background: #1b1b1b;
+      border: 3px solid #00e676;
+      border-radius: 25px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 48px;
+      cursor: pointer;
+      transition: transform 0.3s, background 0.3s, box-shadow 0.3s;
+    }
+
+    .icon:hover {
+      transform: scale(1.15);
+      background: #00e676;
+      color: #0f0f0f;
+      box-shadow: 0 0 20px #00e676;
+    }
+
+    @media (max-width: 600px) {
+      .icon {
+        width: 90px;
+        height: 90px;
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Bienvenue</h1>
+
+  <div class="icons">
+    <div class="icon" onclick="location.href='video.html'">🎥</div>
+    <div class="icon" onclick="location.href='students.html'">👥</div>
+  </div>
+</body>
+</html>

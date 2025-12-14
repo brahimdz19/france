@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Élèves</title>
+  <link rel="icon" href="png.png" type="image/png">
+
+  <style>
+    body {
+      margin: 0;
+      background-color: #0f0f0f;
+      color: #00e676;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    li {
+      background: #1b1b1b;
+      border: 2px solid #00e676;
+      margin: 10px 0;
+      padding: 15px;
+      text-align: center;
+      border-radius: 12px;
+      font-size: 18px;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    li:hover {
+      transform: scale(1.05);
+      background: #00e676;
+      color: #0f0f0f;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: #00e676;
+      color: #0f0f0f;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Liste des élèves</h1>
+
+  <ul>
+    <li>BRAHIM DEHANI</li>
+    <li>Abdelouadoud Ouaglal</li>
+    <li>Ghassen benouari</li>
+    <li>ISLAM MANSORI</li>
+  </ul>
+
+  <button onclick="history.back()">⬅ Retour</button>
+</body>
+</html>
+
